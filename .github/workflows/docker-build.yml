@@ -6,7 +6,7 @@ on:
     paths:
       - "CURRENT_VERSION"
       - "Dockerfile"
-      - ".github/workflows/build-pocketbase.yml"
+      - ".github/workflows/docker-build.yml"
   workflow_dispatch:
 
 env:
